@@ -1,0 +1,25 @@
+[project]
+name = "producttensor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.2.15",
+    "langchain-ollama>=1.1.0",
+    "langgraph>=1.1.8",
+    "pydantic>=2.13.2",
+    "rich>=15.0.0",
+    "typer>=0.24.1",
+]
+
+[dependency-groups]
+dev = ["pyright>=1.1.408", "ruff>=0.15.11"]
+
+[project.scripts]
+producttensor = "producttensor.main:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
